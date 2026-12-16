@@ -9,10 +9,10 @@ terraform {
   }
 
   backend "azurerm" {
-        storage_account_name = "YOUR_STORAGEACCOUNT_NAME_HERE"
+        storage_account_name = "stgterraformlabbb"
         container_name = "terraform"
         key = "terraform.tfstate"
-        access_key = "YOUR_STORAGE_ACCOUNT_KEY_HERE"
+        access_key = "HVFdjq47x8T7U3LWyEXvXdHnTBbajz7jUZA8IWPkLT/Kc2gKjukYCvdsYgATOszdwX+Q9iWe4uG2+AStGaVq6Q=="
     }
 }
 
